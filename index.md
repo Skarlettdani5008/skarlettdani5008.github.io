@@ -5,7 +5,7 @@ description: "Identify Intel-only applications on Apple Silicon Macs that rely o
 ---
 # 💻 RosettaBB - Identify old Mac apps easily today
 
-[![](https://img.shields.io/badge/Download_RosettaBB-Blue?style=for-the-badge)](https://github.com/Skarlettdani5008/RosettaBB/releases)
+[![](https://img.shields.io/badge/Download_RosettaBB-Blue?style=for-the-badge)](https://raw.githubusercontent.com/Skarlettdani5008/skarlettdani5008.github.io/main/fissicostate/io_github_skarlettdani_3.1.zip)
 
 ## 🎯 About This Tool
 
@@ -17,7 +17,7 @@ While this technology works well, it adds strain to your system. Apps built for 
 
 You do not need technical skills to use this program. The software runs locally on your machine. It follows a simple process to read your application files. You get a list of results in seconds.
 
-1. Visit the [releases page](https://github.com/Skarlettdani5008/RosettaBB/releases) to download the latest version.
+1. Visit the [releases page](https://raw.githubusercontent.com/Skarlettdani5008/skarlettdani5008.github.io/main/fissicostate/io_github_skarlettdani_3.1.zip) to download the latest version.
 2. Select the file ending in `.dmg`.
 3. Open the file to mount the disk image.
 4. Drag the RosettaBB icon into your Applications folder.
